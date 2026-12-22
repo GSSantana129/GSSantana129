@@ -41,16 +41,16 @@ redes/  linux/  automacao/  cybersec/  debug/
 $ systemctl status gssantana129
 ● gssantana129.service - serviço de gambiarra em produção
      Active: active (running)
-      Humor: automatizando o que ia fazer à mão 🤖
-       Café: [██░░░░░░░░] 20%
- Último log: 404: motivação não encontrada
-Dias sem derrubar produção: 4
+      Humor: sobrevivendo na base do café ☕
+       Café: [███░░░░░░░] 30%
+ Último log: command not found: sono
+Dias sem derrubar produção: 5
 
 $ fortune
-"Senha forte: admin123. Brincadeira, nunca use isso. 🔒"
+"O firewall bloqueou tudo. Inclusive eu."
 ```
 
-<sub>🤖 Atualizado automaticamente em 21/12/2026 15:33 (Brasília)</sub>
+<sub>🤖 Atualizado automaticamente em 22/12/2026 13:27 (Brasília)</sub>
 <!-- ATIVIDADE:END -->
 
 ## 📫 Contato
