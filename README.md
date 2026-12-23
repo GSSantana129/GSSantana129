@@ -41,16 +41,16 @@ redes/  linux/  automacao/  cybersec/  debug/
 $ systemctl status gssantana129
 ● gssantana129.service - serviço de gambiarra em produção
      Active: active (running)
-      Humor: sobrevivendo na base do café ☕
-       Café: [███░░░░░░░] 30%
- Último log: command not found: sono
-Dias sem derrubar produção: 5
+      Humor: hackeando (só em lab, claro) 🕶️
+       Café: [██░░░░░░░░] 20%
+ Último log: Works on my machine
+Dias sem derrubar produção: 6
 
 $ fortune
-"O firewall bloqueou tudo. Inclusive eu."
+"Não é bug, é feature não documentada."
 ```
 
-<sub>🤖 Atualizado automaticamente em 22/12/2026 13:27 (Brasília)</sub>
+<sub>🤖 Atualizado automaticamente em 23/12/2026 13:14 (Brasília)</sub>
 <!-- ATIVIDADE:END -->
 
 ## 📫 Contato
